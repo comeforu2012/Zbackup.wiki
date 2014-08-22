@@ -7,7 +7,7 @@ GC代码：
 `
 ***
 ### 公告：
-* 此版流量不足，请暂用火狐版：[https://github.com/comeforu2012/truth/wiki/FirefoxPlus](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)或者使用不限制流量的ChromeFG：[https://github.com/comeforu2012/truth/wiki/ChromeFG](https://github.com/comeforu2012/truth/wiki/ChromeFG) 
+* 此版流量已不足，请暂用火狐版：[https://github.com/comeforu2012/truth/wiki/FirefoxPlus](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)或者使用不限制流量的ChromeFG：[https://github.com/comeforu2012/truth/wiki/ChromeFG](https://github.com/comeforu2012/truth/wiki/ChromeFG) 
 
 <b><font size="4">公告：</font></b>
 <li>此版流量已不足，请暂用火狐版：<a href="https://github.com/comeforu2012/truth/wiki/FirefoxPlus">https://github.com/comeforu2012/truth/wiki/FirefoxPlus</a>或者使用不限制流量的ChromeFG：<a href="https://github.com/comeforu2012/truth/wiki/ChromeFG">https://github.com/comeforu2012/truth/wiki/ChromeFG</a>
