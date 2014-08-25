@@ -4,6 +4,13 @@
 
 ***
 
+<b><font size="5">公告：</font></b>
+<li><b><font size="3">由于此版新的流量近几天做不到及时增加，所以请暂时使用功能同样的火狐版（Firefox+goagent组合）：<a href="https://github.com/comeforu2012/truth/wiki/FirefoxPlus">https://github.com/comeforu2012/truth/wiki/FirefoxPlus</a>；或者使用不限制流量的ChromeFG（Chrome+freegate组合）：<a href="https://github.com/comeforu2012/truth/wiki/ChromeFG">https://github.com/comeforu2012/truth/wiki/ChromeFG</a>。</font></b>
+
+<br>
+<hr>
+<hr>
+<hr>
 
 
 ### 公告：
