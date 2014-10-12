@@ -37,5 +37,3 @@
 <li><font color="#3366ff">[2013-11-07] </font>使用google_hk设置，解决普遍出现的403问题。<li><font color="#3366ff">[2013-07-10] </font>更新goagent版本到v3.0.2。修复一些小问题。
 <li><font color="#3366ff">[2013-06-30] </font>此版修复个别使用者不能播放youtube视频的问题。
 <li><font color="#3366ff">[2013-06-14] </font>今天第一次在这里发布。此版每天流量是<b><font color="#3366ff" size="2">1150</font></b>G。chrome版本是v26，goagent版本是v3.0.1-45.
-<br>在此感谢GoAgent项目的所有参与者；同时感谢Google提供流量支持。
-<hr>
