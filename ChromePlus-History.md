@@ -1,5 +1,4 @@
-#summary 更新历史
-<b><font size="4">更新历史：</font></b>
+# 更新历史
 <li><font color="#3366ff">[2014年9月15日] </font>暂停记录和流量相关的更新历史。
 <li>……
 <li><font color="#3366ff">[2014年8月27日] </font>发布150G的版本。使用旧版goagent。
