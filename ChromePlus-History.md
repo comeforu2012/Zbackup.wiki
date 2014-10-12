@@ -36,4 +36,4 @@
 <li><font color="#3366ff">[2013-11-20] </font>添加并使用goagent PAC模式，改善youtube视频断流的问题。
 <li><font color="#3366ff">[2013-11-07] </font>使用google_hk设置，解决普遍出现的403问题。<li><font color="#3366ff">[2013-07-10] </font>更新goagent版本到v3.0.2。修复一些小问题。
 <li><font color="#3366ff">[2013-06-30] </font>此版修复个别使用者不能播放youtube视频的问题。
-<li><font color="#3366ff">[2013-06-14] </font>今天第一次在这里发布。此版每天流量是<b><font color="#3366ff" size="2">1150</font></b>G。chrome版本是v26，goagent版本是v3.0.1-45.
+<li><font color="#3366ff">[2013-06-14] </font>今天第一次在[这里](https://code.google.com/p/chromeplus/)（Google Code）发布。此版每天流量是<b><font color="#3366ff" size="2">1150</font></b>G。chrome版本是v26，goagent版本是v3.0.1-45.
