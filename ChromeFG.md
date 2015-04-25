@@ -10,7 +10,7 @@
  几个下载地址是一样的文件，任选一个下载。
 > * 百度盘：http://pan.baidu.com/s/1eQw9vNG 提取密码：d3mv
 > * 好盘：http://howfile.com/file/d6wfyr2/992d25a0/
-> * 微软网盘：
+> * 微软网盘：http://1drv.ms/1ErDZ2h
 > * `百度盘：【FG出帆－L翻N水】`
 
  文件校验信息：
