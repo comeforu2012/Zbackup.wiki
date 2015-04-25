@@ -10,7 +10,7 @@
  几个下载地址是一样的文件，任选一个下载。
 > * 百度盘：http://pan.baidu.com/s/1mgKJGSw 提取密码：g2h5
 > * 好盘：http://howfile.com/file/d6wfyr2/0a48f4fd/
-> * 微软网盘：
+> * 微软网盘：http://1drv.ms/1ErGz8h
 > * `百度盘：【普帆水L－N】`
 
  文件校验信息：
