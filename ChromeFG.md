@@ -18,4 +18,4 @@
 >  * 文件名: ChromeFG_v2015.04.25.7z
 >  * MD5: 88531E6AA75F950B01770F1E32CA4B4D
 
-##[本页面短网址：is.gd/ChromeFG](http://is.gd/ChromeFG)
+
